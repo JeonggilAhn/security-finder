@@ -1,0 +1,5 @@
+{
+  "name": "security-finder",
+  "description": "설계서·기획서를 보안·개인정보 관점에서 의심하며 검토하는 서브에이전트",
+  "version": "0.1.0"
+}
